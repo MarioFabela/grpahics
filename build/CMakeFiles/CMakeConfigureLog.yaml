@@ -1,0 +1,2790 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineSystem.cmake:218 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.26200 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeNinjaFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Program used to build from build.ninja files."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ninja-build"
+      - "ninja"
+      - "samu"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/WinAVR-20081205/bin/"
+      - "C:/WinAVR-20081205/utils/bin/"
+      - "C:/WinAVR-20100110/bin/"
+      - "C:/WinAVR-20100110/utils/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Graphviz/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/diosg/.dotnet/tools/"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/diosg/AppData/Roaming/npm/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/Linux/bin/ConnectionManagerExe/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/vcpkg/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/ninja-build.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/ninja-build.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/ninja-build"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/ninja.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/ninja.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/ninja"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/samu.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/samu.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/samu"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/ninja-build.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/ninja-build.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/ninja-build"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/ninja.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/ninja.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/ninja"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/samu.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/samu.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/samu"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/ninja-build.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/ninja-build.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/ninja-build"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/ninja.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/ninja.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/ninja"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/samu.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/samu.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/samu"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/ninja-build.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/ninja-build.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/ninja-build"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/ninja.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/ninja.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/ninja"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/samu.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/samu.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/samu"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/ninja-build.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/ninja-build.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/ninja-build"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/ninja.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/ninja.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/ninja"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/samu.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/samu.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/samu"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/ninja-build.com"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/ninja-build.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/ninja-build"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/ninja.com"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/ninja.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/ninja"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/samu.com"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/samu.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/samu"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/ninja-build.com"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/ninja-build.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/ninja-build"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/ninja.com"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/ninja.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/ninja"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/samu.com"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/samu.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/samu"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/ninja-build.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/ninja-build.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/ninja-build"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/ninja.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/ninja.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/ninja"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/samu.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/samu.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/samu"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/ninja-build.com"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/ninja-build.exe"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/ninja-build"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/ninja.com"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/ninja.exe"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/ninja"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/samu.com"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/samu.exe"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/samu"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/ninja-build.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/ninja-build.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/ninja-build"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/ninja.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/ninja.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/ninja"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/samu.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/samu.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/samu"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/ninja-build.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/ninja-build.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/ninja-build"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/ninja.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/ninja.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/ninja"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/samu.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/samu.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/samu"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/ninja-build.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/ninja-build.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/ninja-build"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/ninja.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/ninja.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/ninja"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/samu.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/samu.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/samu"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/ninja-build.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/ninja-build.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/ninja-build"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/ninja.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/ninja.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/ninja"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/samu.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/samu.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/samu"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/ninja-build.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/ninja-build.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/ninja-build"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/ninja.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/ninja.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/ninja"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/samu.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/samu.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/samu"
+      - "C:/WinAVR-20081205/bin/ninja-build.com"
+      - "C:/WinAVR-20081205/bin/ninja-build.exe"
+      - "C:/WinAVR-20081205/bin/ninja-build"
+      - "C:/WinAVR-20081205/bin/ninja.com"
+      - "C:/WinAVR-20081205/bin/ninja.exe"
+      - "C:/WinAVR-20081205/bin/ninja"
+      - "C:/WinAVR-20081205/bin/samu.com"
+      - "C:/WinAVR-20081205/bin/samu.exe"
+      - "C:/WinAVR-20081205/bin/samu"
+      - "C:/WinAVR-20081205/utils/bin/ninja-build.com"
+      - "C:/WinAVR-20081205/utils/bin/ninja-build.exe"
+      - "C:/WinAVR-20081205/utils/bin/ninja-build"
+      - "C:/WinAVR-20081205/utils/bin/ninja.com"
+      - "C:/WinAVR-20081205/utils/bin/ninja.exe"
+      - "C:/WinAVR-20081205/utils/bin/ninja"
+      - "C:/WinAVR-20081205/utils/bin/samu.com"
+      - "C:/WinAVR-20081205/utils/bin/samu.exe"
+      - "C:/WinAVR-20081205/utils/bin/samu"
+      - "C:/WinAVR-20100110/bin/ninja-build.com"
+      - "C:/WinAVR-20100110/bin/ninja-build.exe"
+      - "C:/WinAVR-20100110/bin/ninja-build"
+      - "C:/WinAVR-20100110/bin/ninja.com"
+      - "C:/WinAVR-20100110/bin/ninja.exe"
+      - "C:/WinAVR-20100110/bin/ninja"
+      - "C:/WinAVR-20100110/bin/samu.com"
+      - "C:/WinAVR-20100110/bin/samu.exe"
+      - "C:/WinAVR-20100110/bin/samu"
+      - "C:/WinAVR-20100110/utils/bin/ninja-build.com"
+      - "C:/WinAVR-20100110/utils/bin/ninja-build.exe"
+      - "C:/WinAVR-20100110/utils/bin/ninja-build"
+      - "C:/WinAVR-20100110/utils/bin/ninja.com"
+      - "C:/WinAVR-20100110/utils/bin/ninja.exe"
+      - "C:/WinAVR-20100110/utils/bin/ninja"
+      - "C:/WinAVR-20100110/utils/bin/samu.com"
+      - "C:/WinAVR-20100110/utils/bin/samu.exe"
+      - "C:/WinAVR-20100110/utils/bin/samu"
+      - "C:/Windows/System32/ninja-build.com"
+      - "C:/Windows/System32/ninja-build.exe"
+      - "C:/Windows/System32/ninja-build"
+      - "C:/Windows/System32/ninja.com"
+      - "C:/Windows/System32/ninja.exe"
+      - "C:/Windows/System32/ninja"
+      - "C:/Windows/System32/samu.com"
+      - "C:/Windows/System32/samu.exe"
+      - "C:/Windows/System32/samu"
+      - "C:/Windows/ninja-build.com"
+      - "C:/Windows/ninja-build.exe"
+      - "C:/Windows/ninja-build"
+      - "C:/Windows/ninja.com"
+      - "C:/Windows/ninja.exe"
+      - "C:/Windows/ninja"
+      - "C:/Windows/samu.com"
+      - "C:/Windows/samu.exe"
+      - "C:/Windows/samu"
+      - "C:/Windows/System32/wbem/ninja-build.com"
+      - "C:/Windows/System32/wbem/ninja-build.exe"
+      - "C:/Windows/System32/wbem/ninja-build"
+      - "C:/Windows/System32/wbem/ninja.com"
+      - "C:/Windows/System32/wbem/ninja.exe"
+      - "C:/Windows/System32/wbem/ninja"
+      - "C:/Windows/System32/wbem/samu.com"
+      - "C:/Windows/System32/wbem/samu.exe"
+      - "C:/Windows/System32/wbem/samu"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/ninja-build.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/ninja-build.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/ninja-build"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/ninja.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/ninja.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/ninja"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/samu.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/samu.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/samu"
+      - "C:/Windows/System32/OpenSSH/ninja-build.com"
+      - "C:/Windows/System32/OpenSSH/ninja-build.exe"
+      - "C:/Windows/System32/OpenSSH/ninja-build"
+      - "C:/Windows/System32/OpenSSH/ninja.com"
+      - "C:/Windows/System32/OpenSSH/ninja.exe"
+      - "C:/Windows/System32/OpenSSH/ninja"
+      - "C:/Windows/System32/OpenSSH/samu.com"
+      - "C:/Windows/System32/OpenSSH/samu.exe"
+      - "C:/Windows/System32/OpenSSH/samu"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/ninja-build.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/ninja-build.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/ninja-build"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/ninja.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/ninja.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/ninja"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/samu.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/samu.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/samu"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/ninja-build.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/ninja-build.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/ninja-build"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/ninja.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/ninja.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/ninja"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/samu.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/samu.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/samu"
+      - "C:/Program Files/dotnet/ninja-build.com"
+      - "C:/Program Files/dotnet/ninja-build.exe"
+      - "C:/Program Files/dotnet/ninja-build"
+      - "C:/Program Files/dotnet/ninja.com"
+      - "C:/Program Files/dotnet/ninja.exe"
+      - "C:/Program Files/dotnet/ninja"
+      - "C:/Program Files/dotnet/samu.com"
+      - "C:/Program Files/dotnet/samu.exe"
+      - "C:/Program Files/dotnet/samu"
+      - "C:/Program Files/Graphviz/bin/ninja-build.com"
+      - "C:/Program Files/Graphviz/bin/ninja-build.exe"
+      - "C:/Program Files/Graphviz/bin/ninja-build"
+      - "C:/Program Files/Graphviz/bin/ninja.com"
+      - "C:/Program Files/Graphviz/bin/ninja.exe"
+      - "C:/Program Files/Graphviz/bin/ninja"
+      - "C:/Program Files/Graphviz/bin/samu.com"
+      - "C:/Program Files/Graphviz/bin/samu.exe"
+      - "C:/Program Files/Graphviz/bin/samu"
+      - "C:/Program Files/Git/cmd/ninja-build.com"
+      - "C:/Program Files/Git/cmd/ninja-build.exe"
+      - "C:/Program Files/Git/cmd/ninja-build"
+      - "C:/Program Files/Git/cmd/ninja.com"
+      - "C:/Program Files/Git/cmd/ninja.exe"
+      - "C:/Program Files/Git/cmd/ninja"
+      - "C:/Program Files/Git/cmd/samu.com"
+      - "C:/Program Files/Git/cmd/samu.exe"
+      - "C:/Program Files/Git/cmd/samu"
+      - "C:/Program Files/nodejs/ninja-build.com"
+      - "C:/Program Files/nodejs/ninja-build.exe"
+      - "C:/Program Files/nodejs/ninja-build"
+      - "C:/Program Files/nodejs/ninja.com"
+      - "C:/Program Files/nodejs/ninja.exe"
+      - "C:/Program Files/nodejs/ninja"
+      - "C:/Program Files/nodejs/samu.com"
+      - "C:/Program Files/nodejs/samu.exe"
+      - "C:/Program Files/nodejs/samu"
+      - "C:/ProgramData/chocolatey/bin/ninja-build.com"
+      - "C:/ProgramData/chocolatey/bin/ninja-build.exe"
+      - "C:/ProgramData/chocolatey/bin/ninja-build"
+      - "C:/ProgramData/chocolatey/bin/ninja.com"
+      - "C:/ProgramData/chocolatey/bin/ninja.exe"
+      - "C:/ProgramData/chocolatey/bin/ninja"
+      - "C:/ProgramData/chocolatey/bin/samu.com"
+      - "C:/ProgramData/chocolatey/bin/samu.exe"
+      - "C:/ProgramData/chocolatey/bin/samu"
+      - "C:/Program Files/CMake/bin/ninja-build.com"
+      - "C:/Program Files/CMake/bin/ninja-build.exe"
+      - "C:/Program Files/CMake/bin/ninja-build"
+      - "C:/Program Files/CMake/bin/ninja.com"
+      - "C:/Program Files/CMake/bin/ninja.exe"
+      - "C:/Program Files/CMake/bin/ninja"
+      - "C:/Program Files/CMake/bin/samu.com"
+      - "C:/Program Files/CMake/bin/samu.exe"
+      - "C:/Program Files/CMake/bin/samu"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/ninja-build.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/ninja-build.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/ninja-build"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/ninja.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/ninja.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/ninja"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/samu.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/samu.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/samu"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/ninja-build.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/ninja-build.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/ninja-build"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/ninja.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/ninja.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/ninja"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/samu.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/samu.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/samu"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/ninja-build.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/ninja-build.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/ninja-build"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/ninja.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/ninja.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/ninja"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/samu.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/samu.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/samu"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/ninja-build.com"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/ninja-build.exe"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/ninja-build"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/ninja.com"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/ninja.exe"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/ninja"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/samu.com"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/samu.exe"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/samu"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/ninja-build.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/ninja-build.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/ninja-build"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/ninja.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/ninja.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/ninja"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/samu.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/samu.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/samu"
+      - "C:/Users/diosg/.dotnet/tools/ninja-build.com"
+      - "C:/Users/diosg/.dotnet/tools/ninja-build.exe"
+      - "C:/Users/diosg/.dotnet/tools/ninja-build"
+      - "C:/Users/diosg/.dotnet/tools/ninja.com"
+      - "C:/Users/diosg/.dotnet/tools/ninja.exe"
+      - "C:/Users/diosg/.dotnet/tools/ninja"
+      - "C:/Users/diosg/.dotnet/tools/samu.com"
+      - "C:/Users/diosg/.dotnet/tools/samu.exe"
+      - "C:/Users/diosg/.dotnet/tools/samu"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/ninja-build.com"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/ninja-build.exe"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/ninja-build"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/ninja.com"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/ninja.exe"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/ninja"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/samu.com"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/samu.exe"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/samu"
+      - "C:/Users/diosg/AppData/Roaming/npm/ninja-build.com"
+      - "C:/Users/diosg/AppData/Roaming/npm/ninja-build.exe"
+      - "C:/Users/diosg/AppData/Roaming/npm/ninja-build"
+      - "C:/Users/diosg/AppData/Roaming/npm/ninja.com"
+      - "C:/Users/diosg/AppData/Roaming/npm/ninja.exe"
+      - "C:/Users/diosg/AppData/Roaming/npm/ninja"
+      - "C:/Users/diosg/AppData/Roaming/npm/samu.com"
+      - "C:/Users/diosg/AppData/Roaming/npm/samu.exe"
+      - "C:/Users/diosg/AppData/Roaming/npm/samu"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/ninja-build.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/ninja-build.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/ninja-build"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/ninja.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/ninja.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/ninja"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/samu.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/samu.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/samu"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/ninja-build.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/ninja-build.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/ninja-build"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/ninja.com"
+    found: "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/ninja.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX86\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\VCPackages"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\TestWindow"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\MSBuild\\Current\\bin\\Roslyn"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\Extensions\\Microsoft\\CodeCoverage.Console"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\\\x86"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\\\MSBuild\\Current\\Bin\\amd64"
+        - "C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\Tools\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WinAVR-20081205\\bin"
+        - "C:\\WinAVR-20081205\\utils\\bin"
+        - "C:\\WinAVR-20100110\\bin"
+        - "C:\\WinAVR-20100110\\utils\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Graphviz\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\diosg\\.dotnet\\tools"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\diosg\\AppData\\Roaming\\npm"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\vcpkg"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompiler.cmake:63 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:69 (_cmake_find_compiler)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER"
+    description: "CXX compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: false
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "c++"
+      - "g++"
+      - "cl"
+      - "bcc"
+      - "icx"
+      - "clang++"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/WinAVR-20081205/bin/"
+      - "C:/WinAVR-20081205/utils/bin/"
+      - "C:/WinAVR-20100110/bin/"
+      - "C:/WinAVR-20100110/utils/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Graphviz/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/diosg/.dotnet/tools/"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/diosg/AppData/Roaming/npm/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/Linux/bin/ConnectionManagerExe/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/vcpkg/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/c++.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/c++.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/c++"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/g++.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/g++.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/g++"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/cl.com"
+    found: "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/cl.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX86\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\VCPackages"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\TestWindow"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\MSBuild\\Current\\bin\\Roslyn"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\Extensions\\Microsoft\\CodeCoverage.Console"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\\\x86"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\\\MSBuild\\Current\\Bin\\amd64"
+        - "C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\Tools\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WinAVR-20081205\\bin"
+        - "C:\\WinAVR-20081205\\utils\\bin"
+        - "C:\\WinAVR-20100110\\bin"
+        - "C:\\WinAVR-20100110\\utils\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Graphviz\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\diosg\\.dotnet\\tools"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\diosg\\AppData\\Roaming\\npm"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\vcpkg"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:501 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:538 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX86\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\VCPackages"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\TestWindow"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\MSBuild\\Current\\bin\\Roslyn"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\Extensions\\Microsoft\\CodeCoverage.Console"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\\\x86"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\\\MSBuild\\Current\\Bin\\amd64"
+        - "C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\Tools\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WinAVR-20081205\\bin"
+        - "C:\\WinAVR-20081205\\utils\\bin"
+        - "C:\\WinAVR-20100110\\bin"
+        - "C:\\WinAVR-20100110\\utils\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Graphviz\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\diosg\\.dotnet\\tools"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\diosg\\AppData\\Roaming\\npm"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\vcpkg"
+      ENV{INCLUDE}:
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\include"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Auxiliary\\VS\\include"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\ucrt"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\um"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\shared"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\winrt"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\cppwinrt"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/cl.exe 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      Microsoft (R) C/C++ Optimizing Compiler Version 19.51.36247 for x86
+      (C) Microsoft Corporation. Todos los derechos reservados.
+      
+      CMakeCXXCompilerId.cpp
+      Microsoft (R) Incremental Linker Version 14.51.36247.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+      
+      /out:CMakeCXXCompilerId.exe 
+      CMakeCXXCompilerId.obj 
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CMakeCXXCompilerId.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CMakeCXXCompilerId.obj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/Users/diosg/OneDrive/Documentos/graphics/build/CMakeFiles/4.4.0-rc1/CompilerIdCXX/CMakeCXXCompilerId.exe
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:1379 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:277 (CMAKE_DETERMINE_MSVC_SHOWINCLUDES_PREFIX)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Detecting CXX compiler /showIncludes prefix:
+        main.c
+        Nota: inclusi├│n del archivo: C:\\Users\\diosg\\OneDrive\\Documentos\\graphics\\build\\CMakeFiles\\ShowIncludes\\foo.h
+        
+      Found prefix "Nota: inclusi├│n del archivo: "
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:64 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:102 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/WinAVR-20081205/bin/"
+      - "C:/WinAVR-20081205/utils/bin/"
+      - "C:/WinAVR-20100110/bin/"
+      - "C:/WinAVR-20100110/utils/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Graphviz/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/diosg/.dotnet/tools/"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/diosg/AppData/Roaming/npm/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/Linux/bin/ConnectionManagerExe/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/vcpkg/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/link.com"
+    found: "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX86\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\VCPackages"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\TestWindow"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\MSBuild\\Current\\bin\\Roslyn"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\Extensions\\Microsoft\\CodeCoverage.Console"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\\\x86"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\\\MSBuild\\Current\\Bin\\amd64"
+        - "C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\Tools\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WinAVR-20081205\\bin"
+        - "C:\\WinAVR-20081205\\utils\\bin"
+        - "C:\\WinAVR-20100110\\bin"
+        - "C:\\WinAVR-20100110\\utils\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Graphviz\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\diosg\\.dotnet\\tools"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\diosg\\AppData\\Roaming\\npm"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\vcpkg"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:64 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/WinAVR-20081205/bin/"
+      - "C:/WinAVR-20081205/utils/bin/"
+      - "C:/WinAVR-20100110/bin/"
+      - "C:/WinAVR-20100110/utils/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Graphviz/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/diosg/.dotnet/tools/"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/diosg/AppData/Roaming/npm/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/Linux/bin/ConnectionManagerExe/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/vcpkg/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/lld-link"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/lld-link.com"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/lld-link.exe"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/lld-link"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/lld-link.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/lld-link.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/lld-link"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/lld-link.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/lld-link.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/lld-link"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link"
+      - "C:/WinAVR-20081205/bin/lld-link.com"
+      - "C:/WinAVR-20081205/bin/lld-link.exe"
+      - "C:/WinAVR-20081205/bin/lld-link"
+      - "C:/WinAVR-20081205/utils/bin/lld-link.com"
+      - "C:/WinAVR-20081205/utils/bin/lld-link.exe"
+      - "C:/WinAVR-20081205/utils/bin/lld-link"
+      - "C:/WinAVR-20100110/bin/lld-link.com"
+      - "C:/WinAVR-20100110/bin/lld-link.exe"
+      - "C:/WinAVR-20100110/bin/lld-link"
+      - "C:/WinAVR-20100110/utils/bin/lld-link.com"
+      - "C:/WinAVR-20100110/utils/bin/lld-link.exe"
+      - "C:/WinAVR-20100110/utils/bin/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files/Graphviz/bin/lld-link.com"
+      - "C:/Program Files/Graphviz/bin/lld-link.exe"
+      - "C:/Program Files/Graphviz/bin/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/ProgramData/chocolatey/bin/lld-link.com"
+      - "C:/ProgramData/chocolatey/bin/lld-link.exe"
+      - "C:/ProgramData/chocolatey/bin/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/lld-link.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/lld-link.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/lld-link"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/lld-link.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/lld-link.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/lld-link"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/lld-link.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/lld-link.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/lld-link"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/Users/diosg/.dotnet/tools/lld-link.com"
+      - "C:/Users/diosg/.dotnet/tools/lld-link.exe"
+      - "C:/Users/diosg/.dotnet/tools/lld-link"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link.com"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link.exe"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link"
+      - "C:/Users/diosg/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/diosg/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/diosg/AppData/Roaming/npm/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/Linux/bin/ConnectionManagerExe/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/Linux/bin/ConnectionManagerExe/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/Linux/bin/ConnectionManagerExe/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/vcpkg/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/vcpkg/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/vcpkg/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX86\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\VCPackages"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\TestWindow"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\MSBuild\\Current\\bin\\Roslyn"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\Extensions\\Microsoft\\CodeCoverage.Console"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\\\x86"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\\\MSBuild\\Current\\Bin\\amd64"
+        - "C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\Tools\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WinAVR-20081205\\bin"
+        - "C:\\WinAVR-20081205\\utils\\bin"
+        - "C:\\WinAVR-20100110\\bin"
+        - "C:\\WinAVR-20100110\\utils\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Graphviz\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\diosg\\.dotnet\\tools"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\diosg\\AppData\\Roaming\\npm"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\vcpkg"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/WinAVR-20081205/bin/"
+      - "C:/WinAVR-20081205/utils/bin/"
+      - "C:/WinAVR-20100110/bin/"
+      - "C:/WinAVR-20100110/utils/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Graphviz/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/diosg/.dotnet/tools/"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/diosg/AppData/Roaming/npm/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/Linux/bin/ConnectionManagerExe/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/vcpkg/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/link.com"
+    found: "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX86\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\VCPackages"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\TestWindow"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\MSBuild\\Current\\bin\\Roslyn"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\Extensions\\Microsoft\\CodeCoverage.Console"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\\\x86"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\\\MSBuild\\Current\\Bin\\amd64"
+        - "C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\Tools\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WinAVR-20081205\\bin"
+        - "C:\\WinAVR-20081205\\utils\\bin"
+        - "C:\\WinAVR-20100110\\bin"
+        - "C:\\WinAVR-20100110\\utils\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Graphviz\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\diosg\\.dotnet\\tools"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\diosg\\AppData\\Roaming\\npm"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\vcpkg"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mt"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/WinAVR-20081205/bin/"
+      - "C:/WinAVR-20081205/utils/bin/"
+      - "C:/WinAVR-20100110/bin/"
+      - "C:/WinAVR-20100110/utils/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Graphviz/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/diosg/.dotnet/tools/"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/diosg/AppData/Roaming/npm/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/Linux/bin/ConnectionManagerExe/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/vcpkg/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/mt.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/mt.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/mt"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/mt.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/mt.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/mt"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/mt.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/mt.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/mt"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/mt.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/mt.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/mt"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/mt.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/mt.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/mt"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/mt.com"
+    found: "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/mt.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX86\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\VCPackages"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\TestWindow"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\MSBuild\\Current\\bin\\Roslyn"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\Extensions\\Microsoft\\CodeCoverage.Console"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\\\x86"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\\\MSBuild\\Current\\Bin\\amd64"
+        - "C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\Tools\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WinAVR-20081205\\bin"
+        - "C:\\WinAVR-20081205\\utils\\bin"
+        - "C:\\WinAVR-20100110\\bin"
+        - "C:\\WinAVR-20100110\\utils\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Graphviz\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\diosg\\.dotnet\\tools"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\diosg\\AppData\\Roaming\\npm"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\vcpkg"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lib"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/WinAVR-20081205/bin/"
+      - "C:/WinAVR-20081205/utils/bin/"
+      - "C:/WinAVR-20100110/bin/"
+      - "C:/WinAVR-20100110/utils/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Graphviz/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/diosg/.dotnet/tools/"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/diosg/AppData/Roaming/npm/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/Linux/bin/ConnectionManagerExe/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/vcpkg/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/lib.com"
+    found: "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/lib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX86\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\VCPackages"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\TestWindow"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\MSBuild\\Current\\bin\\Roslyn"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\Extensions\\Microsoft\\CodeCoverage.Console"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\\\x86"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\\\MSBuild\\Current\\Bin\\amd64"
+        - "C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\Tools\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WinAVR-20081205\\bin"
+        - "C:\\WinAVR-20081205\\utils\\bin"
+        - "C:\\WinAVR-20100110\\bin"
+        - "C:\\WinAVR-20100110\\utils\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Graphviz\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\diosg\\.dotnet\\tools"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\diosg\\AppData\\Roaming\\npm"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\vcpkg"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompiler.cmake:54 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:64 (_cmake_find_compiler)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER"
+    description: "C compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "cc"
+      - "gcc"
+      - "cl"
+      - "bcc"
+      - "xlc"
+      - "icx"
+      - "clang"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/cc.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/cc.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/cc"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/gcc.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/gcc.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/gcc"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/cl.com"
+    found: "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/cl.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX86\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\VCPackages"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\TestWindow"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\MSBuild\\Current\\bin\\Roslyn"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\Extensions\\Microsoft\\CodeCoverage.Console"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\\\x86"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\\\MSBuild\\Current\\Bin\\amd64"
+        - "C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\Tools\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WinAVR-20081205\\bin"
+        - "C:\\WinAVR-20081205\\utils\\bin"
+        - "C:\\WinAVR-20100110\\bin"
+        - "C:\\WinAVR-20100110\\utils\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Graphviz\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\diosg\\.dotnet\\tools"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\diosg\\AppData\\Roaming\\npm"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\vcpkg"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:501 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:538 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX86\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\VCPackages"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\TestWindow"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\MSBuild\\Current\\bin\\Roslyn"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\Extensions\\Microsoft\\CodeCoverage.Console"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\\\x86"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\\\MSBuild\\Current\\Bin\\amd64"
+        - "C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\Tools\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WinAVR-20081205\\bin"
+        - "C:\\WinAVR-20081205\\utils\\bin"
+        - "C:\\WinAVR-20100110\\bin"
+        - "C:\\WinAVR-20100110\\utils\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Graphviz\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\diosg\\.dotnet\\tools"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\diosg\\AppData\\Roaming\\npm"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\vcpkg"
+      ENV{INCLUDE}:
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\include"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Auxiliary\\VS\\include"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\include\\10.0.26100.0\\ucrt"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\um"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\shared"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\winrt"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\\\include\\10.0.26100.0\\\\cppwinrt"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/cl.exe 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      Microsoft (R) C/C++ Optimizing Compiler Version 19.51.36247 for x86
+      (C) Microsoft Corporation. Todos los derechos reservados.
+      
+      CMakeCCompilerId.c
+      Microsoft (R) Incremental Linker Version 14.51.36247.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+      
+      /out:CMakeCCompilerId.exe 
+      CMakeCCompilerId.obj 
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.obj"
+      
+      The C compiler identification is MSVC, found in:
+        C:/Users/diosg/OneDrive/Documentos/graphics/build/CMakeFiles/4.4.0-rc1/CompilerIdC/CMakeCCompilerId.exe
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:1379 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerId.cmake:277 (CMAKE_DETERMINE_MSVC_SHOWINCLUDES_PREFIX)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Detecting C compiler /showIncludes prefix:
+        main.c
+        Nota: inclusi├│n del archivo: C:\\Users\\diosg\\OneDrive\\Documentos\\graphics\\build\\CMakeFiles\\ShowIncludes\\foo.h
+        
+      Found prefix "Nota: inclusi├│n del archivo: "
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:64 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/WinAVR-20081205/bin/"
+      - "C:/WinAVR-20081205/utils/bin/"
+      - "C:/WinAVR-20100110/bin/"
+      - "C:/WinAVR-20100110/utils/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Graphviz/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/diosg/.dotnet/tools/"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/diosg/AppData/Roaming/npm/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/Linux/bin/ConnectionManagerExe/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/vcpkg/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/lld-link"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/lld-link.com"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/lld-link.exe"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/lld-link"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/lld-link.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/lld-link.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/lld-link"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/lld-link.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/lld-link.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/lld-link"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link"
+      - "C:/WinAVR-20081205/bin/lld-link.com"
+      - "C:/WinAVR-20081205/bin/lld-link.exe"
+      - "C:/WinAVR-20081205/bin/lld-link"
+      - "C:/WinAVR-20081205/utils/bin/lld-link.com"
+      - "C:/WinAVR-20081205/utils/bin/lld-link.exe"
+      - "C:/WinAVR-20081205/utils/bin/lld-link"
+      - "C:/WinAVR-20100110/bin/lld-link.com"
+      - "C:/WinAVR-20100110/bin/lld-link.exe"
+      - "C:/WinAVR-20100110/bin/lld-link"
+      - "C:/WinAVR-20100110/utils/bin/lld-link.com"
+      - "C:/WinAVR-20100110/utils/bin/lld-link.exe"
+      - "C:/WinAVR-20100110/utils/bin/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files/Graphviz/bin/lld-link.com"
+      - "C:/Program Files/Graphviz/bin/lld-link.exe"
+      - "C:/Program Files/Graphviz/bin/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/ProgramData/chocolatey/bin/lld-link.com"
+      - "C:/ProgramData/chocolatey/bin/lld-link.exe"
+      - "C:/ProgramData/chocolatey/bin/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/lld-link.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/lld-link.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/lld-link"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/lld-link.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/lld-link.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/lld-link"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/lld-link.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/lld-link.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/lld-link"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/Users/diosg/.dotnet/tools/lld-link.com"
+      - "C:/Users/diosg/.dotnet/tools/lld-link.exe"
+      - "C:/Users/diosg/.dotnet/tools/lld-link"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link.com"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link.exe"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link"
+      - "C:/Users/diosg/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/diosg/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/diosg/AppData/Roaming/npm/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/Linux/bin/ConnectionManagerExe/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/Linux/bin/ConnectionManagerExe/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/Linux/bin/ConnectionManagerExe/lld-link"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/vcpkg/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/vcpkg/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/vcpkg/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX86\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\VCPackages"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\TestWindow"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\MSBuild\\Current\\bin\\Roslyn"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\Extensions\\Microsoft\\CodeCoverage.Console"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\\\x86"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\\\MSBuild\\Current\\Bin\\amd64"
+        - "C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\Tools\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WinAVR-20081205\\bin"
+        - "C:\\WinAVR-20081205\\utils\\bin"
+        - "C:\\WinAVR-20100110\\bin"
+        - "C:\\WinAVR-20100110\\utils\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Graphviz\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\diosg\\.dotnet\\tools"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\diosg\\AppData\\Roaming\\npm"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\vcpkg"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-MSVC.cmake:592 (enable_language)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-MSVC.cmake:565 (__windows_compiler_msvc_enable_rc)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-MSVC-CXX.cmake:6 (__windows_compiler_msvc)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCXXInformation.cmake:48 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rc"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/WinAVR-20081205/bin/"
+      - "C:/WinAVR-20081205/utils/bin/"
+      - "C:/WinAVR-20100110/bin/"
+      - "C:/WinAVR-20100110/utils/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Graphviz/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/diosg/.dotnet/tools/"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/diosg/AppData/Roaming/npm/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/Linux/bin/ConnectionManagerExe/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/vcpkg/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/DiamondSquareTerrain/bin/"
+      - "C:/Program Files (x86)/DiamondSquareTerrain/sbin/"
+      - "C:/Program Files (x86)/DiamondSquareTerrain/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/rc.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/rc.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/rc"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/rc.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/rc.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/rc"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/rc.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/rc.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/rc"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/rc.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/rc.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/rc"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/rc.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/rc.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/rc"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/rc.com"
+    found: "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/rc.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX86\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\VCPackages"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\TestWindow"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\MSBuild\\Current\\bin\\Roslyn"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\Extensions\\Microsoft\\CodeCoverage.Console"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\\\x86"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\\\MSBuild\\Current\\Bin\\amd64"
+        - "C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\Tools\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WinAVR-20081205\\bin"
+        - "C:\\WinAVR-20081205\\utils\\bin"
+        - "C:\\WinAVR-20100110\\bin"
+        - "C:\\WinAVR-20100110\\utils\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Graphviz\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\diosg\\.dotnet\\tools"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\diosg\\AppData\\Roaming\\npm"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\vcpkg"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/DiamondSquareTerrain"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/DiamondSquareTerrain"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:120 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Users/diosg/OneDrive/Documentos/graphics/build/CMakeFiles/CMakeScratch/TryCompile-01lyg9"
+      binary: "C:/Users/diosg/OneDrive/Documentos/graphics/build/CMakeFiles/CMakeScratch/TryCompile-01lyg9"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: "/machine:X86"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: 'C:/Users/diosg/OneDrive/Documentos/graphics/build/CMakeFiles/CMakeScratch/TryCompile-01lyg9'
+        
+        Run Build Command(s): C:/PROGRA~2/MICROS~2/18/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v cmTC_053c8
+        [1/2] "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx86\\x86\\cl.exe"  /nologo /TP -D_MBCS  /DWIN32 /D_WINDOWS /GR /EHsc  /Zi /Ob0 /Od /RTC1 -MDd /showIncludes /FoCMakeFiles\\cmTC_053c8.dir\\CMakeCXXCompilerABI.cpp.obj /FdCMakeFiles\\cmTC_053c8.dir\\ /FS -c "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCXXCompilerABI.cpp"
+        Nota: inclusi├│n del archivo: C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCompilerABI.h
+        [2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && "C:\\Program Files\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1951 --intdir=CMakeFiles\\cmTC_053c8.dir --rc="C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x86\\rc.exe" --mt="C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x86\\mt.exe" --manifests  -- "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx86\\x86\\link.exe" /nologo CMakeFiles\\cmTC_053c8.dir\\CMakeCXXCompilerABI.cpp.obj  /out:cmTC_053c8.exe /implib:cmTC_053c8.lib /pdb:cmTC_053c8.pdb /version:0.0 /machine:X86  /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓúñΓóªΓíñΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓóÇΓí╛ΓáüΓíƒΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓó╕ΓíÇΓáêΓúçΓóÇΓúÇΓúÇΓúÇΓúÇΓúÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓóÿΓú╖ΓúäΓúÖΓíÅΓáüΓáÇΓáÇΓó¼ΓúëΓáÖΓá╢ΓúäΓúÇΓúÇΓúÇΓúáΓúñΓúñΓíäΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓóÇΓú╝Γá┐ΓáƒΓáëΓáëΓáÇΓáÇΓáÇΓáÇΓáÇΓáëΓáÖΓá¢Γó┐ΓáëΓáëΓáüΓáÇΓáÇΓó╕ΓíçΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓúÇΓú╢Γí┐ΓáüΓáÇΓáÇΓáÇΓáÇΓíäΓáÇΓó░ΓúåΓáÇΓáÇΓáÇΓáÇΓáÿΓúçΓáÇΓáÇΓáÇΓóÇΓú╕ΓíçΓáÇΓáÇΓáÇ
+        Γó┤Γá₧Γá¢ΓáëΓó╣ΓíäΓó░ΓíåΓáÇΓáÇΓó╕Γó┐ΓíåΓá╕ΓíƒΓúºΓáÇΓáÇΓáÇΓáÇΓó╣ΓíñΓá╢Γá¢Γá¢Γú┐ΓíàΓáÇΓáÇΓáÇ
+        Γá╕ΓúçΓáÇΓáÇΓá╕ΓíçΓó╕ΓáÇΓáÇΓú╢Γú┐ΓáñΓá┐ΓúåΓú┐ΓáÖΓú│ΓúäΓáÇΓáÇΓáêΓúºΓáÇΓáÇΓú║Γú╜ΓáçΓáÇΓáÇΓáÇ
+        ΓáÇΓáÖΓú╢Γú╢Γá┐ΓíçΓú╛ΓíçΓáÇΓú┐Γú┐Γú╢ΓíäΓáÖΓó┐ΓíäΓáÅΓá╗Γú╖ΓúäΓáÇΓó╗Γí╢Γó┐Γú┐Γá┐ΓáéΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓá╣ΓíåΓáÇΓú┐ΓáïΓó╖ΓíÇΓú┐ΓíƒΓáçΓáëΓáÇΓáÇΓáüΓáÇΓáÇΓó╗Γí╝Γú┐Γá┐Γá╖Γú╛ΓúàΓíÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓá╣Γú╛Γú╖Γí╢Γá╛Γó╖Γú╕Γú╖ΓíÇΓáÇΓáÇΓúåΓúñΓú┤ΓúñΓú╛Γí┐ΓúÅΓúÇΓáÇΓó╗Γí┐ΓáüΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓó╣ΓúºΓúäΓúñΓá┐Γú┐Γú┐Γú┐Γó╢Γú╢Γú╛Γú»Γú┐Γó┐ΓáüΓú╕ΓáÅΓáÖΓá¢Γá╢ΓúäΓíÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓóáΓú╛Γú┐Γá╖ΓáêΓóüΓú┐ΓúäΓú╗Γú┐Γú╣Γú┐Γú╝Γú╕ΓúºΓáÇΓáÇΓáÇΓáÇΓóêΓú╖ΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓúáΓú╢ΓáƒΓáïΓáêΓó│ΓúñΓú╛ΓíÑΓó╜ΓíÅΓú┐ΓáëΓú╕Γí┐Γó»Γú┐Γó╖Γú╝ΓáâΓáÇΓó╕ΓíçΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓá╗ΓúÅΓáÇΓáÇΓáÇΓú╛ΓáüΓó╗ΓíƒΓáïΓú┐Γú┐ΓáÇΓú┐ΓúÇΓúñΓú┐Γú╝Γá¢ΓáçΓóÇΓí┐ΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÿΓúçΓáÇΓáÇΓáêΓó╖Γú┐ΓáƒΓá¢Γú╗ΓíƒΓóÇΓíƒΓáäΓóÇΓú┐ΓíçΓáÇΓáÇΓó╕ΓíçΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓóÇΓú╕ΓúºΓáÇΓáÇΓáÇΓú┐ΓáåΓó░Γú┐ΓóóΓú╝ΓáâΓáÇΓú╛Γó┐ΓíÇΓáÇΓáÇΓú╝Γú┐Γú╖Γó▓ΓúªΓíä
+        ΓáÇΓáÇΓáÇΓáÉΓúÅΓó╗Γú¡Γú┐ΓíçΓáÇΓúÇΓí┐ΓáÇΓó╕ΓúºΓí╛Γú┐ΓíÇΓáÇΓóíΓú╛Γá╗Γó┐Γú┤Γú┐Γú┐ΓúúΓú╛Γá┐ΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓá╣ΓúäΓá╗Γá┐ΓúúΓú┤Γá┐Γá╢Γá╢Γí┐ΓáëΓúçΓáêΓó│ΓúñΓá┐Γú┐Γú╢ΓíƒΓá╣Γú┐Γá¢ΓáïΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓá╣Γó╖Γú╛Γú┐ΓíƒΓá¢Γá╢Γó╝ΓúçΓúÇΓú┐ΓúáΓí┤Γó┐ΓíûΓá¢Γó»ΓúÖΓí╛ΓáëΓáÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáêΓú┐Γú┐Γá╖Γá╢ΓóñΓú╝ΓúçΓúáΓú╜ΓúçΓúáΓúñΓú╖Γí┤Γá₧Γó┐ΓíäΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓú┐ΓíåΓáÇΓáÇΓáÇΓáëΓáÖΓú╖ΓáêΓó╖ΓúÇΓúñΓá╛Γú╢Γú╢Γú╛Γú┐ΓíäΓáÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÿΓú┐ΓíñΓí┤ΓáÆΓú¢Γú¢Γú┐ΓúäΓúêΓú╗Γí╛ΓóïΓáëΓáÇΓáÇΓó╣Γú┐ΓáÇΓáÇΓáÇΓáÇΓáÇdiosg@Marthex
+        -------------
+        OS: Windows 11 Home (25H2) x86_64
+        Host: 83JE (LOQ 15IRX10)
+        Kernel: WIN32_NT 10.0.26200.8655
+        Uptime: 1 hour, 27 mins
+        Packages: 20 (choco)
+        Shell: CMD 10.0.26100.8521
+        Display (BOE0C29): 1920x1080 @ 1.25x in 16", 144 Hz [Built-in]
+        WM: Desktop Window Manager 10.0.26100.8521
+        WM Theme: Custom - #3F3F3F (System: Dark, Apps: Dark)
+        Theme: Fluent
+        Icons: Recycle Bin
+        Font: Segoe UI (15pt) [Caption / Menu / Message / Status]
+        Cursor: Windows Default (32px)
+        Terminal: setup 4.7.25.0
+        CPU: 13th Gen Intel(R) Core(TM) i5-13450HX (16) @ 2.61 GHz
+        GPU 1: Intel(R) UHD Graphics (128.00 MiB) [Integrated]
+        GPU 2: NVIDIA GeForce RTX 5050 Laptop GPU (7.64 GiB) [Discrete]
+        Memory: 12.40 GiB / 15.71 GiB (79%)
+        Swap: 736.31 MiB / 7.00 GiB (10%)
+        Disk (C:\\): 267.63 GiB / 474.72 GiB (56%) - NTFS
+        Disk (D:\\): 337.84 GiB / 930.61 GiB (36%) - NTFS
+        Local IP (Wi-Fi): 10.100.83.178/19
+        Battery (CRB Battery 0): 57% [AC Connected, Charging]
+        Locale: es-MX
+        
+                                
+                                
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:288 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        link line: [[2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && "C:\\Program Files\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1951 --intdir=CMakeFiles\\cmTC_053c8.dir --rc="C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x86\\rc.exe" --mt="C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x86\\mt.exe" --manifests  -- "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx86\\x86\\link.exe" /nologo CMakeFiles\\cmTC_053c8.dir\\CMakeCXXCompilerABI.cpp.obj  /out:cmTC_053c8.exe /implib:cmTC_053c8.lib /pdb:cmTC_053c8.pdb /version:0.0 /machine:X86  /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."] ==> linker [C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx86\\x86\\link.exe]
+        linker tool for 'CXX': C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/link.exe 
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:334 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.51.36247.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:120 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/Users/diosg/OneDrive/Documentos/graphics/build/CMakeFiles/CMakeScratch/TryCompile-6nsqrq"
+      binary: "C:/Users/diosg/OneDrive/Documentos/graphics/build/CMakeFiles/CMakeScratch/TryCompile-6nsqrq"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:X86"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: 'C:/Users/diosg/OneDrive/Documentos/graphics/build/CMakeFiles/CMakeScratch/TryCompile-6nsqrq'
+        
+        Run Build Command(s): C:/PROGRA~2/MICROS~2/18/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v cmTC_ab416
+        [1/2] "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx86\\x86\\cl.exe"  /nologo -D_MBCS  /DWIN32 /D_WINDOWS  /Zi /Ob0 /Od /RTC1 -MDd /showIncludes /FoCMakeFiles\\cmTC_ab416.dir\\CMakeCCompilerABI.c.obj /FdCMakeFiles\\cmTC_ab416.dir\\ /FS -c "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCCompilerABI.c"
+        Nota: inclusi├│n del archivo: C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCompilerABI.h
+        [2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && "C:\\Program Files\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1951 --intdir=CMakeFiles\\cmTC_ab416.dir --rc="C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x86\\rc.exe" --mt="C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x86\\mt.exe" --manifests  -- "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx86\\x86\\link.exe" /nologo CMakeFiles\\cmTC_ab416.dir\\CMakeCCompilerABI.c.obj  /out:cmTC_ab416.exe /implib:cmTC_ab416.lib /pdb:cmTC_ab416.pdb /version:0.0 /machine:X86  /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓúñΓóªΓíñΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓóÇΓí╛ΓáüΓíƒΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓó╕ΓíÇΓáêΓúçΓóÇΓúÇΓúÇΓúÇΓúÇΓúÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓóÿΓú╖ΓúäΓúÖΓíÅΓáüΓáÇΓáÇΓó¼ΓúëΓáÖΓá╢ΓúäΓúÇΓúÇΓúÇΓúáΓúñΓúñΓíäΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓóÇΓú╝Γá┐ΓáƒΓáëΓáëΓáÇΓáÇΓáÇΓáÇΓáÇΓáëΓáÖΓá¢Γó┐ΓáëΓáëΓáüΓáÇΓáÇΓó╕ΓíçΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓúÇΓú╢Γí┐ΓáüΓáÇΓáÇΓáÇΓáÇΓíäΓáÇΓó░ΓúåΓáÇΓáÇΓáÇΓáÇΓáÿΓúçΓáÇΓáÇΓáÇΓóÇΓú╕ΓíçΓáÇΓáÇΓáÇ
+        Γó┤Γá₧Γá¢ΓáëΓó╣ΓíäΓó░ΓíåΓáÇΓáÇΓó╕Γó┐ΓíåΓá╕ΓíƒΓúºΓáÇΓáÇΓáÇΓáÇΓó╣ΓíñΓá╢Γá¢Γá¢Γú┐ΓíàΓáÇΓáÇΓáÇ
+        Γá╕ΓúçΓáÇΓáÇΓá╕ΓíçΓó╕ΓáÇΓáÇΓú╢Γú┐ΓáñΓá┐ΓúåΓú┐ΓáÖΓú│ΓúäΓáÇΓáÇΓáêΓúºΓáÇΓáÇΓú║Γú╜ΓáçΓáÇΓáÇΓáÇ
+        ΓáÇΓáÖΓú╢Γú╢Γá┐ΓíçΓú╛ΓíçΓáÇΓú┐Γú┐Γú╢ΓíäΓáÖΓó┐ΓíäΓáÅΓá╗Γú╖ΓúäΓáÇΓó╗Γí╢Γó┐Γú┐Γá┐ΓáéΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓá╣ΓíåΓáÇΓú┐ΓáïΓó╖ΓíÇΓú┐ΓíƒΓáçΓáëΓáÇΓáÇΓáüΓáÇΓáÇΓó╗Γí╝Γú┐Γá┐Γá╖Γú╛ΓúàΓíÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓá╣Γú╛Γú╖Γí╢Γá╛Γó╖Γú╕Γú╖ΓíÇΓáÇΓáÇΓúåΓúñΓú┤ΓúñΓú╛Γí┐ΓúÅΓúÇΓáÇΓó╗Γí┐ΓáüΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓó╣ΓúºΓúäΓúñΓá┐Γú┐Γú┐Γú┐Γó╢Γú╢Γú╛Γú»Γú┐Γó┐ΓáüΓú╕ΓáÅΓáÖΓá¢Γá╢ΓúäΓíÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓóáΓú╛Γú┐Γá╖ΓáêΓóüΓú┐ΓúäΓú╗Γú┐Γú╣Γú┐Γú╝Γú╕ΓúºΓáÇΓáÇΓáÇΓáÇΓóêΓú╖ΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓúáΓú╢ΓáƒΓáïΓáêΓó│ΓúñΓú╛ΓíÑΓó╜ΓíÅΓú┐ΓáëΓú╕Γí┐Γó»Γú┐Γó╖Γú╝ΓáâΓáÇΓó╕ΓíçΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓá╗ΓúÅΓáÇΓáÇΓáÇΓú╛ΓáüΓó╗ΓíƒΓáïΓú┐Γú┐ΓáÇΓú┐ΓúÇΓúñΓú┐Γú╝Γá¢ΓáçΓóÇΓí┐ΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÿΓúçΓáÇΓáÇΓáêΓó╖Γú┐ΓáƒΓá¢Γú╗ΓíƒΓóÇΓíƒΓáäΓóÇΓú┐ΓíçΓáÇΓáÇΓó╕ΓíçΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓóÇΓú╕ΓúºΓáÇΓáÇΓáÇΓú┐ΓáåΓó░Γú┐ΓóóΓú╝ΓáâΓáÇΓú╛Γó┐ΓíÇΓáÇΓáÇΓú╝Γú┐Γú╖Γó▓ΓúªΓíä
+        ΓáÇΓáÇΓáÇΓáÉΓúÅΓó╗Γú¡Γú┐ΓíçΓáÇΓúÇΓí┐ΓáÇΓó╕ΓúºΓí╛Γú┐ΓíÇΓáÇΓóíΓú╛Γá╗Γó┐Γú┤Γú┐Γú┐ΓúúΓú╛Γá┐ΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓá╣ΓúäΓá╗Γá┐ΓúúΓú┤Γá┐Γá╢Γá╢Γí┐ΓáëΓúçΓáêΓó│ΓúñΓá┐Γú┐Γú╢ΓíƒΓá╣Γú┐Γá¢ΓáïΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓá╣Γó╖Γú╛Γú┐ΓíƒΓá¢Γá╢Γó╝ΓúçΓúÇΓú┐ΓúáΓí┤Γó┐ΓíûΓá¢Γó»ΓúÖΓí╛ΓáëΓáÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáêΓú┐Γú┐Γá╖Γá╢ΓóñΓú╝ΓúçΓúáΓú╜ΓúçΓúáΓúñΓú╖Γí┤Γá₧Γó┐ΓíäΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓú┐ΓíåΓáÇΓáÇΓáÇΓáëΓáÖΓú╖ΓáêΓó╖ΓúÇΓúñΓá╛Γú╢Γú╢Γú╛Γú┐ΓíäΓáÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÿΓú┐ΓíñΓí┤ΓáÆΓú¢Γú¢Γú┐ΓúäΓúêΓú╗Γí╛ΓóïΓáëΓáÇΓáÇΓó╣Γú┐ΓáÇΓáÇΓáÇΓáÇΓáÇdiosg@Marthex
+        -------------
+        OS: Windows 11 Home (25H2) x86_64
+        Host: 83JE (LOQ 15IRX10)
+        Kernel: WIN32_NT 10.0.26200.8655
+        Uptime: 1 hour, 27 mins
+        Packages: 20 (choco)
+        Shell: CMD 10.0.26100.8521
+        Display (BOE0C29): 1920x1080 @ 1.25x in 16", 144 Hz [Built-in]
+        WM: Desktop Window Manager 10.0.26100.8521
+        WM Theme: Custom - #3F3F3F (System: Dark, Apps: Dark)
+        Theme: Fluent
+        Icons: Recycle Bin
+        Font: Segoe UI (15pt) [Caption / Menu / Message / Status]
+        Cursor: Windows Default (32px)
+        Terminal: setup 4.7.25.0
+        CPU: 13th Gen Intel(R) Core(TM) i5-13450HX (16) @ 2.61 GHz
+        GPU 1: Intel(R) UHD Graphics (128.00 MiB) [Integrated]
+        GPU 2: NVIDIA GeForce RTX 5050 Laptop GPU (7.64 GiB) [Discrete]
+        Memory: 12.42 GiB / 15.71 GiB (79%)
+        Swap: 736.31 MiB / 7.00 GiB (10%)
+        Disk (C:\\): 267.63 GiB / 474.72 GiB (56%) - NTFS
+        Disk (D:\\): 337.84 GiB / 930.61 GiB (36%) - NTFS
+        Local IP (Wi-Fi): 10.100.83.178/19
+        Battery (CRB Battery 0): 57% [AC Connected, Charging]
+        Locale: es-MX
+        
+                                
+                                
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:288 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        link line: [[2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && "C:\\Program Files\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1951 --intdir=CMakeFiles\\cmTC_ab416.dir --rc="C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x86\\rc.exe" --mt="C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x86\\mt.exe" --manifests  -- "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx86\\x86\\link.exe" /nologo CMakeFiles\\cmTC_ab416.dir\\CMakeCCompilerABI.c.obj  /out:cmTC_ab416.exe /implib:cmTC_ab416.lib /pdb:cmTC_ab416.pdb /version:0.0 /machine:X86  /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."] ==> linker [C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx86\\x86\\link.exe]
+        linker tool for 'C': C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/link.exe 
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDetermineCompilerABI.cmake:334 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.51.36247.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake:160 (check_c_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "external/glfw/CMakeLists.txt:60 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "C:/Users/diosg/OneDrive/Documentos/graphics/build/CMakeFiles/CMakeScratch/TryCompile-hn9dfc"
+      binary: "C:/Users/diosg/OneDrive/Documentos/graphics/build/CMakeFiles/CMakeScratch/TryCompile-hn9dfc"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:X86"
+      CMAKE_MODULE_PATH: "C:/Users/diosg/OneDrive/Documentos/graphics/external/glfw/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/diosg/OneDrive/Documentos/graphics/build/CMakeFiles/CMakeScratch/TryCompile-hn9dfc'
+        
+        Run Build Command(s): C:/PROGRA~2/MICROS~2/18/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v cmTC_00b20
+        [1/2] "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx86\\x86\\cl.exe"  /nologo -DCMAKE_HAVE_LIBC_PTHREAD -D_MBCS  /DWIN32 /D_WINDOWS  /Zi /Ob0 /Od /RTC1 -MDd /showIncludes /FoCMakeFiles\\cmTC_00b20.dir\\src.c.obj /FdCMakeFiles\\cmTC_00b20.dir\\ /FS -c C:\\Users\\diosg\\OneDrive\\Documentos\\graphics\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hn9dfc\\src.c
+        FAILED: [code=2] CMakeFiles/cmTC_00b20.dir/src.c.obj 
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx86\\x86\\cl.exe"  /nologo -DCMAKE_HAVE_LIBC_PTHREAD -D_MBCS  /DWIN32 /D_WINDOWS  /Zi /Ob0 /Od /RTC1 -MDd /showIncludes /FoCMakeFiles\\cmTC_00b20.dir\\src.c.obj /FdCMakeFiles\\cmTC_00b20.dir\\ /FS -c C:\\Users\\diosg\\OneDrive\\Documentos\\graphics\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hn9dfc\\src.c
+        C:\\Users\\diosg\\OneDrive\\Documentos\\graphics\\build\\CMakeFiles\\CMakeScratch\\TryCompile-hn9dfc\\src.c(1): fatal error C1083: No se puede abrir el archivo incluir: 'pthread.h': No such file or directory
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake:238 (_threads_check_lib)"
+      - "external/glfw/CMakeLists.txt:60 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthreads"
+    directories:
+      source: "C:/Users/diosg/OneDrive/Documentos/graphics/build/CMakeFiles/CMakeScratch/TryCompile-jbg1bw"
+      binary: "C:/Users/diosg/OneDrive/Documentos/graphics/build/CMakeFiles/CMakeScratch/TryCompile-jbg1bw"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:X86"
+      CMAKE_MODULE_PATH: "C:/Users/diosg/OneDrive/Documentos/graphics/external/glfw/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREADS_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/diosg/OneDrive/Documentos/graphics/build/CMakeFiles/CMakeScratch/TryCompile-jbg1bw'
+        
+        Run Build Command(s): C:/PROGRA~2/MICROS~2/18/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v cmTC_006e0
+        [1/2] "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx86\\x86\\cl.exe"  /nologo -D_MBCS  /DWIN32 /D_WINDOWS -DCHECK_FUNCTION_EXISTS=pthread_create /Zi /Ob0 /Od /RTC1 -MDd /showIncludes /FoCMakeFiles\\cmTC_006e0.dir\\CheckFunctionExists.c.obj /FdCMakeFiles\\cmTC_006e0.dir\\ /FS -c C:\\Users\\diosg\\OneDrive\\Documentos\\graphics\\build\\CMakeFiles\\CMakeScratch\\TryCompile-jbg1bw\\CheckFunctionExists.c
+        [2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && "C:\\Program Files\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1951 --intdir=CMakeFiles\\cmTC_006e0.dir --rc="C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x86\\rc.exe" --mt="C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x86\\mt.exe" --manifests  -- "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx86\\x86\\link.exe" /nologo CMakeFiles\\cmTC_006e0.dir\\CheckFunctionExists.c.obj  /out:cmTC_006e0.exe /implib:cmTC_006e0.lib /pdb:cmTC_006e0.pdb /version:0.0 /machine:X86  /debug /INCREMENTAL /subsystem:console  pthreads.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        FAILED: [code=4294967295] cmTC_006e0.exe 
+        C:\\Windows\\system32\\cmd.exe /C "cd . && "C:\\Program Files\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1951 --intdir=CMakeFiles\\cmTC_006e0.dir --rc="C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x86\\rc.exe" --mt="C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x86\\mt.exe" --manifests  -- "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx86\\x86\\link.exe" /nologo CMakeFiles\\cmTC_006e0.dir\\CheckFunctionExists.c.obj  /out:cmTC_006e0.exe /implib:cmTC_006e0.lib /pdb:cmTC_006e0.pdb /version:0.0 /machine:X86  /debug /INCREMENTAL /subsystem:console  pthreads.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓúñΓóªΓíñΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓóÇΓí╛ΓáüΓíƒΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓó╕ΓíÇΓáêΓúçΓóÇΓúÇΓúÇΓúÇΓúÇΓúÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓóÿΓú╖ΓúäΓúÖΓíÅΓáüΓáÇΓáÇΓó¼ΓúëΓáÖΓá╢ΓúäΓúÇΓúÇΓúÇΓúáΓúñΓúñΓíäΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓóÇΓú╝Γá┐ΓáƒΓáëΓáëΓáÇΓáÇΓáÇΓáÇΓáÇΓáëΓáÖΓá¢Γó┐ΓáëΓáëΓáüΓáÇΓáÇΓó╕ΓíçΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓúÇΓú╢Γí┐ΓáüΓáÇΓáÇΓáÇΓáÇΓíäΓáÇΓó░ΓúåΓáÇΓáÇΓáÇΓáÇΓáÿΓúçΓáÇΓáÇΓáÇΓóÇΓú╕ΓíçΓáÇΓáÇΓáÇ
+        Γó┤Γá₧Γá¢ΓáëΓó╣ΓíäΓó░ΓíåΓáÇΓáÇΓó╕Γó┐ΓíåΓá╕ΓíƒΓúºΓáÇΓáÇΓáÇΓáÇΓó╣ΓíñΓá╢Γá¢Γá¢Γú┐ΓíàΓáÇΓáÇΓáÇ
+        Γá╕ΓúçΓáÇΓáÇΓá╕ΓíçΓó╕ΓáÇΓáÇΓú╢Γú┐ΓáñΓá┐ΓúåΓú┐ΓáÖΓú│ΓúäΓáÇΓáÇΓáêΓúºΓáÇΓáÇΓú║Γú╜ΓáçΓáÇΓáÇΓáÇ
+        ΓáÇΓáÖΓú╢Γú╢Γá┐ΓíçΓú╛ΓíçΓáÇΓú┐Γú┐Γú╢ΓíäΓáÖΓó┐ΓíäΓáÅΓá╗Γú╖ΓúäΓáÇΓó╗Γí╢Γó┐Γú┐Γá┐ΓáéΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓá╣ΓíåΓáÇΓú┐ΓáïΓó╖ΓíÇΓú┐ΓíƒΓáçΓáëΓáÇΓáÇΓáüΓáÇΓáÇΓó╗Γí╝Γú┐Γá┐Γá╖Γú╛ΓúàΓíÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓá╣Γú╛Γú╖Γí╢Γá╛Γó╖Γú╕Γú╖ΓíÇΓáÇΓáÇΓúåΓúñΓú┤ΓúñΓú╛Γí┐ΓúÅΓúÇΓáÇΓó╗Γí┐ΓáüΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓó╣ΓúºΓúäΓúñΓá┐Γú┐Γú┐Γú┐Γó╢Γú╢Γú╛Γú»Γú┐Γó┐ΓáüΓú╕ΓáÅΓáÖΓá¢Γá╢ΓúäΓíÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓóáΓú╛Γú┐Γá╖ΓáêΓóüΓú┐ΓúäΓú╗Γú┐Γú╣Γú┐Γú╝Γú╕ΓúºΓáÇΓáÇΓáÇΓáÇΓóêΓú╖ΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓúáΓú╢ΓáƒΓáïΓáêΓó│ΓúñΓú╛ΓíÑΓó╜ΓíÅΓú┐ΓáëΓú╕Γí┐Γó»Γú┐Γó╖Γú╝ΓáâΓáÇΓó╕ΓíçΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓá╗ΓúÅΓáÇΓáÇΓáÇΓú╛ΓáüΓó╗ΓíƒΓáïΓú┐Γú┐ΓáÇΓú┐ΓúÇΓúñΓú┐Γú╝Γá¢ΓáçΓóÇΓí┐ΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÿΓúçΓáÇΓáÇΓáêΓó╖Γú┐ΓáƒΓá¢Γú╗ΓíƒΓóÇΓíƒΓáäΓóÇΓú┐ΓíçΓáÇΓáÇΓó╕ΓíçΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓóÇΓú╕ΓúºΓáÇΓáÇΓáÇΓú┐ΓáåΓó░Γú┐ΓóóΓú╝ΓáâΓáÇΓú╛Γó┐ΓíÇΓáÇΓáÇΓú╝Γú┐Γú╖Γó▓ΓúªΓíä
+        ΓáÇΓáÇΓáÇΓáÉΓúÅΓó╗Γú¡Γú┐ΓíçΓáÇΓúÇΓí┐ΓáÇΓó╕ΓúºΓí╛Γú┐ΓíÇΓáÇΓóíΓú╛Γá╗Γó┐Γú┤Γú┐Γú┐ΓúúΓú╛Γá┐ΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓá╣ΓúäΓá╗Γá┐ΓúúΓú┤Γá┐Γá╢Γá╢Γí┐ΓáëΓúçΓáêΓó│ΓúñΓá┐Γú┐Γú╢ΓíƒΓá╣Γú┐Γá¢ΓáïΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓá╣Γó╖Γú╛Γú┐ΓíƒΓá¢Γá╢Γó╝ΓúçΓúÇΓú┐ΓúáΓí┤Γó┐ΓíûΓá¢Γó»ΓúÖΓí╛ΓáëΓáÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáêΓú┐Γú┐Γá╖Γá╢ΓóñΓú╝ΓúçΓúáΓú╜ΓúçΓúáΓúñΓú╖Γí┤Γá₧Γó┐ΓíäΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓú┐ΓíåΓáÇΓáÇΓáÇΓáëΓáÖΓú╖ΓáêΓó╖ΓúÇΓúñΓá╛Γú╢Γú╢Γú╛Γú┐ΓíäΓáÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÿΓú┐ΓíñΓí┤ΓáÆΓú¢Γú¢Γú┐ΓúäΓúêΓú╗Γí╛ΓóïΓáëΓáÇΓáÇΓó╣Γú┐ΓáÇΓáÇΓáÇΓáÇΓáÇdiosg@Marthex
+        -------------
+        OS: Windows 11 Home (25H2) x86_64
+        Host: 83JE (LOQ 15IRX10)
+        Kernel: WIN32_NT 10.0.26200.8655
+        Uptime: 1 hour, 31 mins
+        Packages: 20 (choco)
+        Shell: CMD 10.0.26100.8521
+        Display (BOE0C29): 1920x1080 @ 1.25x in 16", 144 Hz [Built-in]
+        WM: Desktop Window Manager 10.0.26100.8521
+        WM Theme: Custom - #3F3F3F (System: Dark, Apps: Dark)
+        Theme: Fluent
+        Icons: Recycle Bin
+        Font: Segoe UI (15pt) [Caption / Menu / Message / Status]
+        Cursor: Windows Default (32px)
+        Terminal: setup 4.7.25.0
+        CPU: 13th Gen Intel(R) Core(TM) i5-13450HX (16) @ 2.61 GHz
+        GPU 1: Intel(R) UHD Graphics (128.00 MiB) [Integrated]
+        GPU 2: NVIDIA GeForce RTX 5050 Laptop GPU (7.64 GiB) [Discrete]
+        Memory: 12.57 GiB / 15.71 GiB (80%)
+        Swap: 745.84 MiB / 7.00 GiB (10%)
+        Disk (C:\\): 267.79 GiB / 474.72 GiB (56%) - NTFS
+        Disk (D:\\): 337.84 GiB / 930.61 GiB (36%) - NTFS
+        Local IP (Wi-Fi): 10.100.83.178/19
+        Battery (CRB Battery 0): 62% [AC Connected, Charging]
+        Locale: es-MX
+        
+                                
+                                
+        LINK Pass 1: command "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx86\\x86\\link.exe /nologo CMakeFiles\\cmTC_006e0.dir\\CheckFunctionExists.c.obj /out:cmTC_006e0.exe /implib:cmTC_006e0.lib /pdb:cmTC_006e0.pdb /version:0.0 /machine:X86 /debug /INCREMENTAL /subsystem:console pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\\cmTC_006e0.dir/intermediate.manifest CMakeFiles\\cmTC_006e0.dir/manifest.res" failed (exit code 1104) with the following output:
+        LINK : fatal error LNK1104: no se puede abrir el archivo 'pthreads.lib'\x0d
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: -1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake:239 (_threads_check_lib)"
+      - "external/glfw/CMakeLists.txt:60 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthread"
+    directories:
+      source: "C:/Users/diosg/OneDrive/Documentos/graphics/build/CMakeFiles/CMakeScratch/TryCompile-ybpao2"
+      binary: "C:/Users/diosg/OneDrive/Documentos/graphics/build/CMakeFiles/CMakeScratch/TryCompile-ybpao2"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:X86"
+      CMAKE_MODULE_PATH: "C:/Users/diosg/OneDrive/Documentos/graphics/external/glfw/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREAD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/diosg/OneDrive/Documentos/graphics/build/CMakeFiles/CMakeScratch/TryCompile-ybpao2'
+        
+        Run Build Command(s): C:/PROGRA~2/MICROS~2/18/BUILDT~1/Common7/IDE/COMMON~1/MICROS~1/CMake/Ninja/ninja.exe -v cmTC_90d17
+        [1/2] "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx86\\x86\\cl.exe"  /nologo -D_MBCS  /DWIN32 /D_WINDOWS -DCHECK_FUNCTION_EXISTS=pthread_create /Zi /Ob0 /Od /RTC1 -MDd /showIncludes /FoCMakeFiles\\cmTC_90d17.dir\\CheckFunctionExists.c.obj /FdCMakeFiles\\cmTC_90d17.dir\\ /FS -c C:\\Users\\diosg\\OneDrive\\Documentos\\graphics\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ybpao2\\CheckFunctionExists.c
+        [2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && "C:\\Program Files\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1951 --intdir=CMakeFiles\\cmTC_90d17.dir --rc="C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x86\\rc.exe" --mt="C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x86\\mt.exe" --manifests  -- "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx86\\x86\\link.exe" /nologo CMakeFiles\\cmTC_90d17.dir\\CheckFunctionExists.c.obj  /out:cmTC_90d17.exe /implib:cmTC_90d17.lib /pdb:cmTC_90d17.pdb /version:0.0 /machine:X86  /debug /INCREMENTAL /subsystem:console  pthread.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        FAILED: [code=4294967295] cmTC_90d17.exe 
+        C:\\Windows\\system32\\cmd.exe /C "cd . && "C:\\Program Files\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1951 --intdir=CMakeFiles\\cmTC_90d17.dir --rc="C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x86\\rc.exe" --mt="C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x86\\mt.exe" --manifests  -- "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx86\\x86\\link.exe" /nologo CMakeFiles\\cmTC_90d17.dir\\CheckFunctionExists.c.obj  /out:cmTC_90d17.exe /implib:cmTC_90d17.lib /pdb:cmTC_90d17.pdb /version:0.0 /machine:X86  /debug /INCREMENTAL /subsystem:console  pthread.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib && cd ."
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓúñΓóªΓíñΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓóÇΓí╛ΓáüΓíƒΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓó╕ΓíÇΓáêΓúçΓóÇΓúÇΓúÇΓúÇΓúÇΓúÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓóÿΓú╖ΓúäΓúÖΓíÅΓáüΓáÇΓáÇΓó¼ΓúëΓáÖΓá╢ΓúäΓúÇΓúÇΓúÇΓúáΓúñΓúñΓíäΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓóÇΓú╝Γá┐ΓáƒΓáëΓáëΓáÇΓáÇΓáÇΓáÇΓáÇΓáëΓáÖΓá¢Γó┐ΓáëΓáëΓáüΓáÇΓáÇΓó╕ΓíçΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓúÇΓú╢Γí┐ΓáüΓáÇΓáÇΓáÇΓáÇΓíäΓáÇΓó░ΓúåΓáÇΓáÇΓáÇΓáÇΓáÿΓúçΓáÇΓáÇΓáÇΓóÇΓú╕ΓíçΓáÇΓáÇΓáÇ
+        Γó┤Γá₧Γá¢ΓáëΓó╣ΓíäΓó░ΓíåΓáÇΓáÇΓó╕Γó┐ΓíåΓá╕ΓíƒΓúºΓáÇΓáÇΓáÇΓáÇΓó╣ΓíñΓá╢Γá¢Γá¢Γú┐ΓíàΓáÇΓáÇΓáÇ
+        Γá╕ΓúçΓáÇΓáÇΓá╕ΓíçΓó╕ΓáÇΓáÇΓú╢Γú┐ΓáñΓá┐ΓúåΓú┐ΓáÖΓú│ΓúäΓáÇΓáÇΓáêΓúºΓáÇΓáÇΓú║Γú╜ΓáçΓáÇΓáÇΓáÇ
+        ΓáÇΓáÖΓú╢Γú╢Γá┐ΓíçΓú╛ΓíçΓáÇΓú┐Γú┐Γú╢ΓíäΓáÖΓó┐ΓíäΓáÅΓá╗Γú╖ΓúäΓáÇΓó╗Γí╢Γó┐Γú┐Γá┐ΓáéΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓá╣ΓíåΓáÇΓú┐ΓáïΓó╖ΓíÇΓú┐ΓíƒΓáçΓáëΓáÇΓáÇΓáüΓáÇΓáÇΓó╗Γí╝Γú┐Γá┐Γá╖Γú╛ΓúàΓíÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓá╣Γú╛Γú╖Γí╢Γá╛Γó╖Γú╕Γú╖ΓíÇΓáÇΓáÇΓúåΓúñΓú┤ΓúñΓú╛Γí┐ΓúÅΓúÇΓáÇΓó╗Γí┐ΓáüΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓó╣ΓúºΓúäΓúñΓá┐Γú┐Γú┐Γú┐Γó╢Γú╢Γú╛Γú»Γú┐Γó┐ΓáüΓú╕ΓáÅΓáÖΓá¢Γá╢ΓúäΓíÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓóáΓú╛Γú┐Γá╖ΓáêΓóüΓú┐ΓúäΓú╗Γú┐Γú╣Γú┐Γú╝Γú╕ΓúºΓáÇΓáÇΓáÇΓáÇΓóêΓú╖ΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓúáΓú╢ΓáƒΓáïΓáêΓó│ΓúñΓú╛ΓíÑΓó╜ΓíÅΓú┐ΓáëΓú╕Γí┐Γó»Γú┐Γó╖Γú╝ΓáâΓáÇΓó╕ΓíçΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓá╗ΓúÅΓáÇΓáÇΓáÇΓú╛ΓáüΓó╗ΓíƒΓáïΓú┐Γú┐ΓáÇΓú┐ΓúÇΓúñΓú┐Γú╝Γá¢ΓáçΓóÇΓí┐ΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÿΓúçΓáÇΓáÇΓáêΓó╖Γú┐ΓáƒΓá¢Γú╗ΓíƒΓóÇΓíƒΓáäΓóÇΓú┐ΓíçΓáÇΓáÇΓó╕ΓíçΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓóÇΓú╕ΓúºΓáÇΓáÇΓáÇΓú┐ΓáåΓó░Γú┐ΓóóΓú╝ΓáâΓáÇΓú╛Γó┐ΓíÇΓáÇΓáÇΓú╝Γú┐Γú╖Γó▓ΓúªΓíä
+        ΓáÇΓáÇΓáÇΓáÉΓúÅΓó╗Γú¡Γú┐ΓíçΓáÇΓúÇΓí┐ΓáÇΓó╕ΓúºΓí╛Γú┐ΓíÇΓáÇΓóíΓú╛Γá╗Γó┐Γú┤Γú┐Γú┐ΓúúΓú╛Γá┐ΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓá╣ΓúäΓá╗Γá┐ΓúúΓú┤Γá┐Γá╢Γá╢Γí┐ΓáëΓúçΓáêΓó│ΓúñΓá┐Γú┐Γú╢ΓíƒΓá╣Γú┐Γá¢ΓáïΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓá╣Γó╖Γú╛Γú┐ΓíƒΓá¢Γá╢Γó╝ΓúçΓúÇΓú┐ΓúáΓí┤Γó┐ΓíûΓá¢Γó»ΓúÖΓí╛ΓáëΓáÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáêΓú┐Γú┐Γá╖Γá╢ΓóñΓú╝ΓúçΓúáΓú╜ΓúçΓúáΓúñΓú╖Γí┤Γá₧Γó┐ΓíäΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓú┐ΓíåΓáÇΓáÇΓáÇΓáëΓáÖΓú╖ΓáêΓó╖ΓúÇΓúñΓá╛Γú╢Γú╢Γú╛Γú┐ΓíäΓáÇΓáÇΓáÇΓáÇΓáÇ
+        ΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÇΓáÿΓú┐ΓíñΓí┤ΓáÆΓú¢Γú¢Γú┐ΓúäΓúêΓú╗Γí╛ΓóïΓáëΓáÇΓáÇΓó╣Γú┐ΓáÇΓáÇΓáÇΓáÇΓáÇdiosg@Marthex
+        -------------
+        OS: Windows 11 Home (25H2) x86_64
+        Host: 83JE (LOQ 15IRX10)
+        Kernel: WIN32_NT 10.0.26200.8655
+        Uptime: 1 hour, 31 mins
+        Packages: 20 (choco)
+        Shell: CMD 10.0.26100.8521
+        Display (BOE0C29): 1920x1080 @ 1.25x in 16", 144 Hz [Built-in]
+        WM: Desktop Window Manager 10.0.26100.8521
+        WM Theme: Custom - #3F3F3F (System: Dark, Apps: Dark)
+        Theme: Fluent
+        Icons: Recycle Bin
+        Font: Segoe UI (15pt) [Caption / Menu / Message / Status]
+        Cursor: Windows Default (32px)
+        Terminal: setup 4.7.25.0
+        CPU: 13th Gen Intel(R) Core(TM) i5-13450HX (16) @ 2.61 GHz
+        GPU 1: Intel(R) UHD Graphics (128.00 MiB) [Integrated]
+        GPU 2: NVIDIA GeForce RTX 5050 Laptop GPU (7.64 GiB) [Discrete]
+        Memory: 12.57 GiB / 15.71 GiB (80%)
+        Swap: 745.84 MiB / 7.00 GiB (10%)
+        Disk (C:\\): 267.79 GiB / 474.72 GiB (56%) - NTFS
+        Disk (D:\\): 337.84 GiB / 930.61 GiB (36%) - NTFS
+        Local IP (Wi-Fi): 10.100.83.178/19
+        Battery (CRB Battery 0): 62% [AC Connected, Charging]
+        Locale: es-MX
+        
+                                
+                                
+        LINK Pass 1: command "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx86\\x86\\link.exe /nologo CMakeFiles\\cmTC_90d17.dir\\CheckFunctionExists.c.obj /out:cmTC_90d17.exe /implib:cmTC_90d17.lib /pdb:cmTC_90d17.pdb /version:0.0 /machine:X86 /debug /INCREMENTAL /subsystem:console pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\\cmTC_90d17.dir/intermediate.manifest CMakeFiles\\cmTC_90d17.dir/manifest.res" failed (exit code 1104) with the following output:
+        LINK : fatal error LNK1104: no se puede abrir el archivo 'pthread.lib'\x0d
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: -1
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindDoxygen.cmake:770 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.4/Modules/FindDoxygen.cmake:955 (_Doxygen_find_doxygen)"
+      - "external/glfw/docs/CMakeLists.txt:35 (find_package)"
+    mode: "program"
+    variable: "DOXYGEN_EXECUTABLE"
+    description: "Doxygen documentation generation tool (https://www.doxygen.nl)"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "doxygen"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/WinAVR-20081205/bin/"
+      - "C:/WinAVR-20081205/utils/bin/"
+      - "C:/WinAVR-20100110/bin/"
+      - "C:/WinAVR-20100110/utils/bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Graphviz/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/diosg/.dotnet/tools/"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Users/diosg/AppData/Roaming/npm/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/Linux/bin/ConnectionManagerExe/"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/vcpkg/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/DiamondSquareTerrain/bin/"
+      - "C:/Program Files (x86)/DiamondSquareTerrain/sbin/"
+      - "C:/Program Files (x86)/DiamondSquareTerrain/"
+      - "/REGISTRY-NOTFOUND/bin/"
+      - "/Applications/Doxygen.app/Contents/Resources/"
+      - "/Applications/Doxygen.app/Contents/MacOS/"
+      - "/Applications/Utilities/Doxygen.app/Contents/Resources/"
+      - "/Applications/Utilities/Doxygen.app/Contents/MacOS/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/doxygen.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/doxygen.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.51.36231/bin/Hostx86/x86/doxygen"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/doxygen.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/doxygen.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/vcpackages/doxygen"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/doxygen.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/doxygen.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/TestWindow/doxygen"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/doxygen.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/doxygen.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/Roslyn/doxygen"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/doxygen.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/doxygen.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/Extensions/Microsoft/CodeCoverage.Console/doxygen"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/doxygen.com"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/doxygen.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/10.0.26100.0/x86/doxygen"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/doxygen.com"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/doxygen.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/bin/x86/doxygen"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/doxygen.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/doxygen.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/MSBuild/Current/Bin/amd64/doxygen"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/doxygen.com"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/doxygen.exe"
+      - "C:/Windows/Microsoft.NET/Framework/v4.0.30319/doxygen"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/doxygen.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/doxygen.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/doxygen"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/doxygen.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/doxygen.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/Tools/doxygen"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/doxygen.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/doxygen.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/Scripts/doxygen"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/doxygen.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/doxygen.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python314/doxygen"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/doxygen.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/doxygen.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/doxygen"
+      - "C:/WinAVR-20081205/bin/doxygen.com"
+      - "C:/WinAVR-20081205/bin/doxygen.exe"
+      - "C:/WinAVR-20081205/bin/doxygen"
+      - "C:/WinAVR-20081205/utils/bin/doxygen.com"
+      - "C:/WinAVR-20081205/utils/bin/doxygen.exe"
+      - "C:/WinAVR-20081205/utils/bin/doxygen"
+      - "C:/WinAVR-20100110/bin/doxygen.com"
+      - "C:/WinAVR-20100110/bin/doxygen.exe"
+      - "C:/WinAVR-20100110/bin/doxygen"
+      - "C:/WinAVR-20100110/utils/bin/doxygen.com"
+      - "C:/WinAVR-20100110/utils/bin/doxygen.exe"
+      - "C:/WinAVR-20100110/utils/bin/doxygen"
+      - "C:/Windows/System32/doxygen.com"
+      - "C:/Windows/System32/doxygen.exe"
+      - "C:/Windows/System32/doxygen"
+      - "C:/Windows/doxygen.com"
+      - "C:/Windows/doxygen.exe"
+      - "C:/Windows/doxygen"
+      - "C:/Windows/System32/wbem/doxygen.com"
+      - "C:/Windows/System32/wbem/doxygen.exe"
+      - "C:/Windows/System32/wbem/doxygen"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/doxygen.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/doxygen.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/doxygen"
+      - "C:/Windows/System32/OpenSSH/doxygen.com"
+      - "C:/Windows/System32/OpenSSH/doxygen.exe"
+      - "C:/Windows/System32/OpenSSH/doxygen"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/doxygen.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/doxygen.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/doxygen"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/doxygen.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/doxygen.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/doxygen"
+      - "C:/Program Files/dotnet/doxygen.com"
+      - "C:/Program Files/dotnet/doxygen.exe"
+      - "C:/Program Files/dotnet/doxygen"
+      - "C:/Program Files/Graphviz/bin/doxygen.com"
+      - "C:/Program Files/Graphviz/bin/doxygen.exe"
+      - "C:/Program Files/Graphviz/bin/doxygen"
+      - "C:/Program Files/Git/cmd/doxygen.com"
+      - "C:/Program Files/Git/cmd/doxygen.exe"
+      - "C:/Program Files/Git/cmd/doxygen"
+      - "C:/Program Files/nodejs/doxygen.com"
+      - "C:/Program Files/nodejs/doxygen.exe"
+      - "C:/Program Files/nodejs/doxygen"
+      - "C:/ProgramData/chocolatey/bin/doxygen.com"
+      - "C:/ProgramData/chocolatey/bin/doxygen.exe"
+      - "C:/ProgramData/chocolatey/bin/doxygen"
+      - "C:/Program Files/CMake/bin/doxygen.com"
+      - "C:/Program Files/CMake/bin/doxygen.exe"
+      - "C:/Program Files/CMake/bin/doxygen"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/doxygen.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/doxygen.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/Scripts/doxygen"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/doxygen.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/doxygen.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Python311/doxygen"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/doxygen.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/doxygen.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Python/Launcher/doxygen"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/doxygen.com"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/doxygen.exe"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WindowsApps/doxygen"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/doxygen.com"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/doxygen.exe"
+      - "C:/Users/diosg/AppData/Local/Programs/Microsoft VS Code/bin/doxygen"
+      - "C:/Users/diosg/.dotnet/tools/doxygen.com"
+      - "C:/Users/diosg/.dotnet/tools/doxygen.exe"
+      - "C:/Users/diosg/.dotnet/tools/doxygen"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/doxygen.com"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/doxygen.exe"
+      - "C:/Users/diosg/AppData/Local/Microsoft/WinGet/Packages/Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe/doxygen"
+      - "C:/Users/diosg/AppData/Roaming/npm/doxygen.com"
+      - "C:/Users/diosg/AppData/Roaming/npm/doxygen.exe"
+      - "C:/Users/diosg/AppData/Roaming/npm/doxygen"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/doxygen.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/doxygen.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/doxygen"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/doxygen.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/doxygen.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/Ninja/doxygen"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/Linux/bin/ConnectionManagerExe/doxygen.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/Linux/bin/ConnectionManagerExe/doxygen.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/Common7/IDE/VC/Linux/bin/ConnectionManagerExe/doxygen"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/vcpkg/doxygen.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/vcpkg/doxygen.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/vcpkg/doxygen"
+      - "C:/Program Files/bin/doxygen.com"
+      - "C:/Program Files/bin/doxygen.exe"
+      - "C:/Program Files/bin/doxygen"
+      - "C:/Program Files/sbin/doxygen.com"
+      - "C:/Program Files/sbin/doxygen.exe"
+      - "C:/Program Files/sbin/doxygen"
+      - "C:/Program Files/doxygen.com"
+      - "C:/Program Files/doxygen.exe"
+      - "C:/Program Files/doxygen"
+      - "C:/Program Files (x86)/bin/doxygen.com"
+      - "C:/Program Files (x86)/bin/doxygen.exe"
+      - "C:/Program Files (x86)/bin/doxygen"
+      - "C:/Program Files (x86)/sbin/doxygen.com"
+      - "C:/Program Files (x86)/sbin/doxygen.exe"
+      - "C:/Program Files (x86)/sbin/doxygen"
+      - "C:/Program Files (x86)/doxygen.com"
+      - "C:/Program Files (x86)/doxygen.exe"
+      - "C:/Program Files (x86)/doxygen"
+      - "C:/Program Files/CMake/bin/doxygen.com"
+      - "C:/Program Files/CMake/bin/doxygen.exe"
+      - "C:/Program Files/CMake/bin/doxygen"
+      - "C:/Program Files/CMake/sbin/doxygen.com"
+      - "C:/Program Files/CMake/sbin/doxygen.exe"
+      - "C:/Program Files/CMake/sbin/doxygen"
+      - "C:/Program Files/CMake/doxygen.com"
+      - "C:/Program Files/CMake/doxygen.exe"
+      - "C:/Program Files/CMake/doxygen"
+      - "C:/Program Files (x86)/DiamondSquareTerrain/bin/doxygen.com"
+      - "C:/Program Files (x86)/DiamondSquareTerrain/bin/doxygen.exe"
+      - "C:/Program Files (x86)/DiamondSquareTerrain/bin/doxygen"
+      - "C:/Program Files (x86)/DiamondSquareTerrain/sbin/doxygen.com"
+      - "C:/Program Files (x86)/DiamondSquareTerrain/sbin/doxygen.exe"
+      - "C:/Program Files (x86)/DiamondSquareTerrain/sbin/doxygen"
+      - "C:/Program Files (x86)/DiamondSquareTerrain/doxygen.com"
+      - "C:/Program Files (x86)/DiamondSquareTerrain/doxygen.exe"
+      - "C:/Program Files (x86)/DiamondSquareTerrain/doxygen"
+      - "/REGISTRY-NOTFOUND/bin/doxygen.com"
+      - "/REGISTRY-NOTFOUND/bin/doxygen.exe"
+      - "/REGISTRY-NOTFOUND/bin/doxygen"
+      - "/Applications/Doxygen.app/Contents/Resources/doxygen.com"
+      - "/Applications/Doxygen.app/Contents/Resources/doxygen.exe"
+      - "/Applications/Doxygen.app/Contents/Resources/doxygen"
+      - "/Applications/Doxygen.app/Contents/MacOS/doxygen.com"
+      - "/Applications/Doxygen.app/Contents/MacOS/doxygen.exe"
+      - "/Applications/Doxygen.app/Contents/MacOS/doxygen"
+      - "/Applications/Utilities/Doxygen.app/Contents/Resources/doxygen.com"
+      - "/Applications/Utilities/Doxygen.app/Contents/Resources/doxygen.exe"
+      - "/Applications/Utilities/Doxygen.app/Contents/Resources/doxygen"
+      - "/Applications/Utilities/Doxygen.app/Contents/MacOS/doxygen.com"
+      - "/Applications/Utilities/Doxygen.app/Contents/MacOS/doxygen.exe"
+      - "/Applications/Utilities/Doxygen.app/Contents/MacOS/doxygen"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX86\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\VCPackages"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\TestWindow"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\MSBuild\\Current\\bin\\Roslyn"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\Extensions\\Microsoft\\CodeCoverage.Console"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\\\x86"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\\\x86"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\\\MSBuild\\Current\\Bin\\amd64"
+        - "C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\Tools\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WinAVR-20081205\\bin"
+        - "C:\\WinAVR-20081205\\utils\\bin"
+        - "C:\\WinAVR-20100110\\bin"
+        - "C:\\WinAVR-20100110\\utils\\bin"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Graphviz\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python311\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\diosg\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\diosg\\.dotnet\\tools"
+        - "C:\\Users\\diosg\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\diosg\\AppData\\Roaming\\npm"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\CMake\\bin"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\CommonExtensions\\Microsoft\\CMake\\Ninja"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\Common7\\IDE\\VC\\Linux\\bin\\ConnectionManagerExe"
+        - "C:\\Program Files (x86)\\Microsoft Visual Studio\\18\\BuildTools\\VC\\vcpkg"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/DiamondSquareTerrain"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/DiamondSquareTerrain"
+...
